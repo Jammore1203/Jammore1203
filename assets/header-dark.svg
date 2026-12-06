@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0f17"/><stop offset="1" stop-color="#111827"/></linearGradient>
+<radialGradient id="g1" cx="0.85" cy="0.1" r="0.55"><stop offset="0" stop-color="#3b82f6" stop-opacity="0.3"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2" cx="0.6" cy="1.0" r="0.5"><stop offset="0" stop-color="#8b5cf6" stop-opacity="0.24"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#f8fafc" stroke-opacity="0.04"/></pattern>
+<clipPath id="r"><rect width="1200" height="420" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#r)">
+<rect width="1200" height="420" fill="url(#bg)"/>
+<rect width="1200" height="420" fill="url(#grid)"/>
+<rect width="1200" height="420" fill="url(#g1)"/>
+<rect width="1200" height="420" fill="url(#g2)"/>
+</g>
+<rect x="0.5" y="0.5" width="1199" height="419" rx="20" fill="none" stroke="#1f2937"/>
+<g>
+<text x="80" y="104" fill="#93c5fd" font-size="14" font-weight="600" letter-spacing="3">SOFTWARE ENGINEER · FOUNDER · UK</text>
+<text x="78" y="172" fill="#f8fafc" font-size="64" font-weight="700" letter-spacing="-1.5">Joseph Creasy</text>
+<text x="80" y="216" fill="#cbd5e1" font-size="21">I build products end to end: the software, the infrastructure it runs on,</text>
+<text x="80" y="246" fill="#cbd5e1" font-size="21">and the business around it.</text>
+</g>
+<line x1="80" y1="282" x2="1120" y2="282" stroke="#1f2937"/>
+<g><text x="80" y="338" fill="#f8fafc" font-size="34" font-weight="700">30+</text><text x="80" y="366" fill="#94a3b8" font-size="15">client sites on one platform</text></g>
+<g><text x="350" y="338" fill="#f8fafc" font-size="34" font-weight="700">2</text><text x="350" y="366" fill="#94a3b8" font-size="15">products live in production</text></g>
+<line x1="326" y1="306" x2="326" y2="370" stroke="#1f2937"/>
+<g><text x="620" y="338" fill="#f8fafc" font-size="34" font-weight="700">10</text><text x="620" y="366" fill="#94a3b8" font-size="15">apps in my own Android OS</text></g>
+<line x1="596" y1="306" x2="596" y2="370" stroke="#1f2937"/>
+<g><text x="890" y="338" fill="#f8fafc" font-size="34" font-weight="700">138,639</text><text x="890" y="366" fill="#94a3b8" font-size="15">neurons simulated on a GPU</text></g>
+<line x1="866" y1="306" x2="866" y2="370" stroke="#1f2937"/>
+</svg>
